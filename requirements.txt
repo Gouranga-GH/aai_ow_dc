@@ -1,0 +1,9 @@
+streamlit
+pandas
+seaborn
+langchain
+langchain_groq
+python-dotenv
+numpy
+scikit-learn
+category_encoders 
